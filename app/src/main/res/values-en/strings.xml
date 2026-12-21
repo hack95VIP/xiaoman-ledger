@@ -1,0 +1,9 @@
+<resources><string name="app_name">Xiaoman Ledger</string><string name="widget_desc">Today spending · Quick add</string><string name="share_label">Record from screenshot</string><string name="wd_today">Spent today</string>
+<string name="wd_quick">Quick add</string>
+<string name="wd_budget">Monthly budget</string>
+<string name="wd_board">Overview</string>
+<string name="wd_donut">Category donut</string>
+<string name="wd_heat">Spending heatmap</string>
+<string name="wd_fixed">Fixed expense reminder</string>
+<string name="wd_glass">Glass card</string>
+</resources>

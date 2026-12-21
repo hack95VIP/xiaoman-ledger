@@ -1,0 +1,19 @@
+小满记账 (Xiaoman Ledger)
+Copyright 2026 hack95VIP
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party software
+--------------------
+- AndroidX and Jetpack Compose libraries
+  Copyright The Android Open Source Project. Licensed under the Apache License 2.0.
+  https://developer.android.com/jetpack
+
+- Kotlin standard library and Kotlin Compose compiler plugin
+  Copyright JetBrains s.r.o. and Kotlin Programming Language contributors. Licensed under the Apache License 2.0.
+  https://kotlinlang.org
+
+- Google ML Kit Text Recognition (Chinese) - com.google.mlkit:text-recognition-chinese
+  Proprietary binary distributed by Google, used for on-device screenshot OCR.
+  It is NOT covered by the Apache License of this project and is subject to the ML Kit Terms of Service:
+  https://developers.google.com/ml-kit/terms

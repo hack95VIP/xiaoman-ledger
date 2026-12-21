@@ -1,0 +1,9 @@
+<resources><string name="app_name">小满记账</string><string name="widget_desc">今日支出 · 快速记账</string><string name="share_label">截图记账</string><string name="wd_today">今日支出</string>
+<string name="wd_quick">快速记账</string>
+<string name="wd_budget">本月预算</string>
+<string name="wd_board">收支看板</string>
+<string name="wd_donut">分类环形图</string>
+<string name="wd_heat">日历热力</string>
+<string name="wd_fixed">固定支出提醒</string>
+<string name="wd_glass">透明玻璃大卡片</string>
+</resources>

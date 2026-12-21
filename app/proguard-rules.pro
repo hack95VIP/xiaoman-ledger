@@ -1,0 +1,1 @@
+-keepclassmembers class com.tong.bookkeeping.ParseHost$J { @android.webkit.JavascriptInterface <methods>; }

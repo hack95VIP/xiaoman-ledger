@@ -1,0 +1,36 @@
+# Gradle / Android
+.gradle/
+build/
+app/build/
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+bin/
+gen/
+out/
+
+# 本地配置与签名（绝不要提交）
+local.properties
+signing.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+google-services.json
+.env
+.env.*
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+*.bak
